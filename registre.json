@@ -8,7 +8,7 @@
   "fraudes_bloquees": 6,
   "honnetes_bloques": 9,
   "modele": "LogisticRegression",
-  "stade": "archive"
+  "stade": "production"
  },
  {
   "version": "1.1.0",
@@ -19,6 +19,6 @@
   "fraudes_bloquees": 31,
   "honnetes_bloques": 329,
   "modele": "LogisticRegression",
-  "stade": "production"
+  "stade": "archive"
  }
 ]
